@@ -436,7 +436,7 @@ pools:
         - "Istana CTW"
         - "Iti Mo'ai"
         - "Japan"
-        - "Java II"
+  #     - "Java II" November 2026
         - "Jungle Beat"
         - "Jurassic"
         - "Justice"
@@ -527,7 +527,7 @@ pools:
   #     - "Nutrient" November 2026
   #     - "Nyxis" April 2026
         - "Oaken Meadow"
-  #     - "Oasis CTW" March 2026
+        - "Oasis CTW"
         - "Oceano CTW"
         - "Odin"
         - "Onier"
@@ -650,7 +650,7 @@ pools:
         - "Summit"
         - "Sunbliss"
         - "Sunburn"
-  #     - "Sunrise Over Paradise" March 2026
+        - "Sunrise Over Paradise"
   #     - "Sunset Glaze" June 2026
         - "Super Bed World"
   #     - "Super Happy Fun World" March 2026
@@ -678,7 +678,7 @@ pools:
   #     - "The Grove" March 2026
   #     - "The High Road" October 2026
         - "The King's Lava Lair"
-        - "The Last Sunset"
+  #     - "The Last Sunset" November 2026
         - "The Nile"
         - "The Sandpit"
         - "The Waiting Room"
@@ -761,7 +761,8 @@ pools:
         - "Xunkohtli"
         - "Yangshuo"
         - "Yermo"
-        - "Zipline III"
+        - "Zipline"
+  #     - "Zipline III" November 2026
         - "Zoo"
   avicus: # Just some of your throwback Avicus maps
     type: voted
@@ -1021,6 +1022,7 @@ pools:
       - "King's Conquest: Rallypoint Beta"
       - "Knockout Stadium"
       - "Knockout Stick Fight"
+      - "Knockout Stick Fight: Pond Edition"
       - "Ladderp II"
       - "Last Team Standing"
       - "MB: Catnap"
