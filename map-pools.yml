@@ -201,7 +201,7 @@ pools:
         - "Azure"
   #     - "Badger Dream" Aug 2026
         - "Badlands"
-  #     - "Baleful Eden" March 2026
+        - "Baleful Eden"
         - "BalloonsDTM"
         - "Bamboo Valley III"
         - "Bamboo Valley V"
@@ -470,7 +470,7 @@ pools:
         - "Long Shot"
         - "Lost Gardens"
         - "Lost Haven"
-        - "Lost World CTF"
+  #     - "Lost World CTF" November 2026
         - "Lotus"
         - "Loyalty DTM"
   #     - "Lunar Crescent" June 2026
@@ -570,7 +570,7 @@ pools:
         - "Puddin' Pops"
         - "Puyt"
         - "Quadrival"
-        - "Quadrosphere Rage"
+  #     - "Quadrosphere Rage" November 2026
         - "Querelous"
   #     - "Quintlet" June 2026
   #     - "Race for Victory 2" June 2026
@@ -645,6 +645,8 @@ pools:
         - "Steam Siege"
   #     - "Steel Valley" July 2026
         - "Still October"
+        - "Storm"
+        - "Stratosphere Rage"
         - "Streamline II"
   #     - "Summer Sadness" June 2026
         - "Summit"
