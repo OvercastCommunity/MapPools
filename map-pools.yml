@@ -245,7 +245,7 @@ pools:
         - "Boletum"
         - "Boom"
   #     - "BoomBox" July 2026
-        - "Boulevard"
+  #     - "Boulevard" November 2026
         - "Bridgid II"
         - "Brisked"
   #     - "Brittlebush" November 2026
@@ -326,7 +326,7 @@ pools:
         - "Downforce II"
   #     - "Downtown" October 2026
         - "Dreamland"
-        - "Dromedary"
+  #     - "Dromedary" November 2026
   #     - "Duality" June 2026
         - "Dust"
         - "Dwyer Hill"
@@ -347,7 +347,7 @@ pools:
         - "Exiled KotF"
         - "Exit"
         - "Exogrid"
-  #     - "Expedition" June 2026
+        - "Expedition"
         - "Extraterrestrial"
         - "Facility"
         - "Factorio Mainbus"
@@ -383,7 +383,7 @@ pools:
         - "Fungi Grove"
   #     - "Garf"
         - "Geometric Domination"
-        - "Gethsemane"
+  #     - "Gethsemane" November 2026
   #     - "Gloomwald" November 2026
         - "Gobi"
         - "Golden Drought"
@@ -419,7 +419,7 @@ pools:
         - "Hot Dam"
         - "Hot Dam Mini"
         - "Hotel Overcast"
-        - "Howdy Partner"
+  #     - "Howdy Partner" November 2026
   #     - "Huanxiang" March 2026
         - "Hydrolock"
   #     - "Ice Miners"
@@ -460,7 +460,7 @@ pools:
         - "Lab'ex"
   #     - "Lasa" March 2026
         - "Lava Dew"
-  #     - "Let's Sell Discounts" March 2026
+        - "Let's Sell Discounts"
   #     - "Level Up" Aug 2026
         - "Levels"
         - "Lilypad"
@@ -586,7 +586,7 @@ pools:
         - "Rattlesnake"
         - "Reindeer Trails"
         - "Renegade"
-  #     - "Research Base" March 2026
+        - "Research Base"
         - "Retaliation 2"
         - "Rice"
         - "Rind Rushers"
@@ -640,6 +640,7 @@ pools:
   #     - "Space Base" June 2023
         - "Space Corp"
         - "Spaceship Battles"
+        - "Splinter"
   #     - "Split Strata" March 2026
         - "Standstill"
         - "State of Decay II"
