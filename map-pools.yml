@@ -157,8 +157,8 @@ pools:
         - "Tron Brady"
       normal:
         - "A Classy Night for a Fight"
-  #     - "Abudor" June 2026
-  #     - "Acapulco" March 2026
+        - "Abudor"
+        - "Acapulco"
         - "Acear I"
         - "Ad Astra"
         - "Ad Infinitum"
@@ -166,7 +166,7 @@ pools:
         - "Aerobellum"
         - "Aerospace"
         - "Aether"
-  #     - "After Hours" March 2026
+        - "After Hours"
         - "Agrostid"
         - "Airship Battle"
         - "Aleppo"
@@ -174,7 +174,7 @@ pools:
         - "Alpine Mining"
         - "Amphitheater"
         - "Ancient"
-        - "Annealing"
+  #     - "Annealing" November 2026
   #     - "Annealing III" October 2026
         - "Annealing IV"
   #     - "Antiquis" March 2026
@@ -226,7 +226,7 @@ pools:
         - "Bed Rush: Drakkar"
         - "Beehive"
         - "Belcrest"
-        - "Belvedere"
+  #     - "Belvedere" November 2026
         - "Bessemer's Process"
   #     - "Beyond"
         - "Biotech"
@@ -286,6 +286,7 @@ pools:
         - "Corrupted Paradise CTW"
         - "cos(tnt)"
         - "Cottage DTM"
+        - "Countryside"
         - "Courtyard Classic"
   #     - "Crater Resort" March 2026
         - "Crippled Divide"
@@ -342,7 +343,7 @@ pools:
   #     - "Ender Blast" June 2026
         - "Entropy Reactor Mk. 1"
         - "Epsilon"
-  #     - "Equinox" March 2026
+        - "Equinox"
         - "Ether"
         - "Exiled KotF"
         - "Exit"
@@ -363,7 +364,7 @@ pools:
         - "Fields of Glory"
   #     - "Fier" October 2026
         - "Firum CTW"
-  #     - "Flags of Samarkand" June 2026
+        - "Flags of Samarkand"
   #     - "Flush Vibes II"
         - "Ford"
         - "Forge Ignea"
@@ -406,7 +407,7 @@ pools:
         - "Harvest"
         - "Haunted Cruiser"
         - "Hau'oli Mau Lanui"
-        - "Haven Tide"
+  #     - "Haven Tide" November 2026
         - "Hearts of Atlantis"
         - "Hekla"
         - "Hemlock"
@@ -420,7 +421,7 @@ pools:
         - "Hot Dam Mini"
         - "Hotel Overcast"
   #     - "Howdy Partner" November 2026
-  #     - "Huanxiang" March 2026
+        - "Huanxiang"
         - "Hydrolock"
   #     - "Ice Miners"
   #     - "Icecream Sandwiched II" June 2026
@@ -442,7 +443,7 @@ pools:
         - "Jungle Beat"
         - "Jurassic"
         - "Justice"
-        - "Kahoy"
+  #     - "Kahoy" November 2026
         - "Kanto"
         - "Keipha CTW"
         - "Kerskyn"
@@ -453,7 +454,7 @@ pools:
         - "Krager"
         - "Kryta: Rage"
         - "Kuusepuu"
-        - "Kyoto"
+  #     - "Kyoto" November 2026
   #     - "Kï" March 2026
         - "La Bataille de l'épée"
         - "La Piazza"
@@ -570,14 +571,14 @@ pools:
         - "Prisma CTW"
   #     - "Promenade" November 2026
         - "Puddin' Pops"
-        - "Puyt"
+  #     - "Puyt" November 2026
         - "Quadrival"
   #     - "Quadrosphere Rage" November 2026
         - "Querelous"
   #     - "Quintlet" June 2026
   #     - "Race for Victory 2" June 2026
         - "Race for Victory 4"
-        - "Raceway"
+  #     - "Raceway" November 2026
   #     - "Rafiki" November 2026
         - "Raid FFA"
         - "Rampant"
@@ -597,7 +598,7 @@ pools:
         - "Rocky Top"
         - "Runic Altar"
         - "Röntgen"
-        - "Rotten"
+  #     - "Rotten" November 2026
         - "Royal"
   #     - "Royal Arena" March 2026
         - "Royal Ascend"
@@ -608,7 +609,7 @@ pools:
         - "Ruffland"
         - "Rushers vs Defenders"
         - "Sakura Garden"
-  #     - "Sakura Garden II" March 2026
+        - "Sakura Garden II"
   #     - "Sanctum Wasser" March 2026
   #     - "Sandstorm" March 2026
   #     - "Sandy" March 2026
@@ -635,7 +636,7 @@ pools:
         - "Snow Level"
         - "Snowdrift Pass"
         - "Snowy Wars"
-  #     - "SolitudeMC" March 2026
+        - "SolitudeMC"
         - "Soviet Mills"
   #     - "Space Base" June 2023
         - "Space Corp"
@@ -654,7 +655,7 @@ pools:
   #     - "Summer Sadness" June 2026
         - "Summit"
         - "Sunbliss"
-        - "Sunburn"
+  #     - "Sunburn" November 2026
         - "Sunrise Over Paradise"
   #     - "Sunset Glaze" June 2026
         - "Super Bed World"
@@ -765,7 +766,7 @@ pools:
         - "Xion"
         - "Xunkohtli"
         - "Yangshuo"
-        - "Yermo"
+  #     - "Yermo" November 2026
         - "Zipline"
   #     - "Zipline III" November 2026
         - "Zoo"
