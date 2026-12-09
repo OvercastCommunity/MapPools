@@ -255,6 +255,7 @@ pools:
         - "Calico"
         - "Cannonball Cove"
   #     - "Canopy"
+        - "Canopy: Hybrid"
         - "Canyon II"
         - "Cargo"
         - "Catre KotH"
@@ -314,6 +315,7 @@ pools:
         - "Desolate Gully CTW"
         - "Diramu Valley DTM"
   #     - "Directrix: 2 Flags" March 2026
+        - "Directrix: TDM "
         - "Discipline"
   #     - "Disc Wars II"
         - "Disc Wars III"
