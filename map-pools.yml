@@ -1,7 +1,5 @@
 pools:
   default:
-    variants:
-      - christmas
     type: voted
     enabled: true
     dynamic: true
@@ -941,8 +939,6 @@ pools:
       - Wool Story Bro
       - Zen
   funky-friday: # Funky Friday events pool
-    variants:
-      - christmas
     type: voted
     cycle-time: -1
     enabled: true
@@ -1117,8 +1113,6 @@ pools:
       - "Whirlpool"
       - "Wool Story Bro"
   tnt-tuesday: # TNT Tuesday events pool
-    variants:
-      - christmas
     type: voted
     cycle-time: -1
     enabled: true
